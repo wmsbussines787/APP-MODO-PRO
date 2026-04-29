@@ -1,0 +1,3184 @@
+[
+  {
+    "id": "semana1",
+    "number": 1,
+    "title": "Semana 1 — Plan de Entrenamiento",
+    "subtitle": "Programa completo · 5 días de entrenamiento",
+    "stats": [
+      {
+        "value": "5",
+        "label": "Días"
+      },
+      {
+        "value": "~6h",
+        "label": "Volumen total"
+      },
+      {
+        "value": "Alto",
+        "label": "Intensidad"
+      },
+      {
+        "value": "3+4",
+        "label": "Upper + Lower"
+      }
+    ],
+    "days": [
+      {
+        "id": "semana1_dia1",
+        "shortId": "dia1",
+        "label": "Día 1",
+        "name": "Upper Body A",
+        "title": "🏋️ Upper Body A",
+        "subtitle": "Día 1 · Tren Superior — Pecho, Espalda, Hombros, Brazos",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Hombros · Pecho · Espalda · Bíceps · Tríceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana1_dia1-ex-0",
+            "name": "High-Low Fly",
+            "tags": [
+              "Pecho",
+              "Hombros ant."
+            ],
+            "muscles": [
+              "Pectoral mayor",
+              "Deltoides anterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: peso ligero para activar sin agotar. Aprox: súbete al peso de tus series efectivas. Top Set: TU SERIE MÁS PESADA — máximo peso con buena técnica, no debes poder hacer otra rep. Back Off: baja el peso pero mantén alta intensidad."
+          },
+          {
+            "id": "semana1_dia1-ex-1",
+            "name": "Press inclinado en Smith",
+            "tags": [
+              "Pecho clavicular",
+              "Hombros"
+            ],
+            "muscles": [
+              "Pectoral clavicular",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Aplica la misma progresión de 4 series. En el Top Set usa el máximo peso que puedas manejar con buena técnica. El Back Off baja el peso pero llega al límite realizando todas las reps que puedas."
+          },
+          {
+            "id": "semana1_dia1-ex-2",
+            "name": "Remo barra T (agarre abierto)",
+            "tags": [
+              "Espalda"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Romboides",
+              "Trapecio medio"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal Aprox Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre ancho, codos hacia afuera. Jala hasta el pecho, aprieta escápulas en el punto máximo. Top Set: máximo esfuerzo con técnica impecable."
+          },
+          {
+            "id": "semana1_dia1-ex-3",
+            "name": "Jalón abierto en máquina",
+            "tags": [
+              "Espalda",
+              "Bíceps"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Redondo mayor",
+              "Bíceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre ancho. Jala hacia el pecho con los codos apuntando hacia abajo y afuera. Mantén pecho arriba durante todo el movimiento."
+          },
+          {
+            "id": "semana1_dia1-ex-4",
+            "name": "Elevaciones laterales en polea (unilateral)",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides lateral",
+              "Supraespinoso"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps/lado",
+            "details": "Cal: 10-15 Serie ef. 1: 10-15 Serie ef. 2: 8-15",
+            "rest": "0:20 / 1:00",
+            "notes": "Series efectivas: máximo esfuerzo, no puedas hacer otra rep. Última serie: llega al límite y realiza todas las reps que puedas apuntando al rango indicado."
+          },
+          {
+            "id": "semana1_dia1-ex-5",
+            "name": "Curl de bíceps en polea",
+            "tags": [
+              "Bíceps"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquial anterior"
+            ],
+            "sets": "3",
+            "reps": "10–15 reps",
+            "details": "Cal: 10-15 Serie ef: máx. esfuerzo Última serie",
+            "rest": "0:30 / 2:00",
+            "notes": "Serie efectiva: Máximo esfuerzo ¡No debes poder hacer otra repetición más! Última serie: llega al límite y realiza todas las reps que puedas."
+          },
+          {
+            "id": "semana1_dia1-ex-6",
+            "name": "Extensión de tríceps con barra",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "(3 cabezas)"
+            ],
+            "sets": "3",
+            "reps": "7–15 reps",
+            "details": "Cal: 10-15 Serie ef: 7-12 Última serie: 7-12",
+            "rest": "0:30 / 2:00",
+            "notes": "Serie efectiva: Máximo esfuerzo. ¡No debes poder hacer otra rep más! Última serie: llega al límite y realiza todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 1
+      },
+      {
+        "id": "semana1_dia2",
+        "shortId": "dia2",
+        "label": "Día 2",
+        "name": "Lower Body A",
+        "title": "🦵 Lower Body A",
+        "subtitle": "Día 2 · Tren Inferior — Cuádriceps, Isquiotibiales, Pantorrillas, Glúteos",
+        "badges": [
+          "⏱ 1h 15m",
+          "🔥 Intensidad Alta",
+          "Piernas · Glúteos · Pantorrillas · Abs"
+        ],
+        "warmups": [
+          {
+            "name": "Patadas frontales",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Floor Touches",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Glute Bridge",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Sentadillas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana1_dia2-ex-0",
+            "name": "Press de pantorrillas",
+            "tags": [
+              "Pantorrillas"
+            ],
+            "muscles": [
+              "Gastrocnemio",
+              "Sóleo"
+            ],
+            "sets": "4",
+            "reps": "10–15 reps",
+            "details": "Cal Aprox Top Set: max Back Off: 10-15",
+            "rest": "0:30",
+            "notes": "Cal: activa sin agotar. Aprox: sube al peso de trabajo. Serie efectiva: Máximo esfuerzo ¡No debes poder hacer otra rep! Última serie: llega al límite."
+          },
+          {
+            "id": "semana1_dia2-ex-1",
+            "name": "Leg Extension",
+            "tags": [
+              "Cuádriceps"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Recto femoral"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal Aprox Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Extiende completamente la pierna en cada rep. Aprieta el cuádriceps en el punto máximo. Top Set: máximo peso con técnica correcta."
+          },
+          {
+            "id": "semana1_dia2-ex-2",
+            "name": "Leg Curl Sentado",
+            "tags": [
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Bíceps femoral",
+              "Semimembranoso"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal Aprox Top Set: 8-12 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa los isquiotibiales con peso ligero. Aprox: sube al peso de trabajo. Top Set: máximo peso posible con buena técnica. Back Off: baja el peso, apunta al rango indicado."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 1
+      },
+      {
+        "id": "semana1_dia3",
+        "shortId": "dia3",
+        "label": "Día 3",
+        "name": "Upper Body B",
+        "title": "💪 Upper Body B",
+        "subtitle": "Día 3 · Tren Superior — Pecho, Espalda, Hombros, Tríceps, Bíceps",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Hombros · Brazos · Espalda · Pecho · Tríceps · Bíceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones de codos",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana1_dia3-ex-0",
+            "name": "Press plano en máquina",
+            "tags": [
+              "Pecho",
+              "Hombros"
+            ],
+            "muscles": [
+              "Pectoral mayor",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa pecho con peso ligero. Top Set: TU SERIE MÁS PESADA — máximo peso con técnica. Back Off: baja el peso, mantén alta intensidad, llega al límite."
+          },
+          {
+            "id": "semana1_dia3-ex-1",
+            "name": "Remo en polea unilateral",
+            "tags": [
+              "Espalda",
+              "Bíceps"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Romboides",
+              "Bíceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Trabaja un lado a la vez. Jala el codo hacia atrás y aprieta la escápula. Top Set: máximo peso con buena técnica. No debes poder hacer otra rep más."
+          },
+          {
+            "id": "semana1_dia3-ex-2",
+            "name": "Kelso Shrugs con mancuernas",
+            "tags": [
+              "Trapecio"
+            ],
+            "muscles": [
+              "Trapecio medio",
+              "Romboides",
+              "Espalda alta"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Retracción de escápulas con ligera inclinación hacia adelante. Aprieta al máximo en el punto de contracción. Mantén la técnica en todas las series."
+          },
+          {
+            "id": "semana1_dia3-ex-3",
+            "name": "Elevaciones laterales con mancuernas (sentado)",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides lateral",
+              "Deltoides anterior",
+              "Supraespinoso"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Sentado para eliminar impulso. Sube hasta la altura de los hombros con codos ligeramente flexionados. Top Set: máximo esfuerzo, no puedas hacer otra rep."
+          },
+          {
+            "id": "semana1_dia3-ex-4",
+            "name": "Extensión de tríceps sobre la cabeza",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "Cabeza larga (estiramiento máximo)"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: máx. esfuerzo Última serie",
+            "rest": "0:30 / 2:00",
+            "notes": "Codos pegados a la cabeza, baja la barra detrás de la nuca. Estiramiento completo de la cabeza larga del tríceps. Máximo esfuerzo en series efectivas."
+          },
+          {
+            "id": "semana1_dia3-ex-5",
+            "name": "Curl de bíceps con barra Z",
+            "tags": [
+              "Bíceps"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquial anterior",
+              "Braquiorradial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre en barra EZ reduce tensión en muñecas. Codos fijos a los costados. Serie efectiva: Máximo esfuerzo. Última serie: llega al límite realizando todas las reps."
+          },
+          {
+            "id": "semana1_dia3-ex-6",
+            "name": "Reverse Fly en polea",
+            "tags": [
+              "Hombros post."
+            ],
+            "muscles": [
+              "Deltoides posterior",
+              "Romboides",
+              "Infraespinoso"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Ligera inclinación hacia adelante. Abre los brazos hacia atrás apretando el deltoides posterior. Controla el movimiento excéntrico. Última serie al límite."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 1
+      },
+      {
+        "id": "semana1_dia4",
+        "shortId": "dia4",
+        "label": "Día 4",
+        "name": "Descanso",
+        "title": "Día 4 — Descanso Activo",
+        "subtitle": "El descanso es parte del entrenamiento. Puedes realizar caminata ligera, movilidad o stretching. Hidratación y nutrición adecuada para recuperarte al 100% para el Día 5.",
+        "badges": [],
+        "warmups": [],
+        "exercises": [],
+        "isRest": true,
+        "weekIndex": 1
+      },
+      {
+        "id": "semana1_dia5",
+        "shortId": "dia5",
+        "label": "Día 5",
+        "name": "Lower Body B",
+        "title": "🦵 Lower Body B",
+        "subtitle": "Día 5 · Tren Inferior — Isquiotibiales, Cuádriceps, Glúteos, Espalda Baja",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Piernas · Espalda Baja · Glúteos · Abs · Pantorrillas"
+        ],
+        "warmups": [
+          {
+            "name": "Patadas frontales",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Floor Touches",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Glute Bridge",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Sentadillas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana1_dia5-ex-0",
+            "name": "Leg Curl Tumbado",
+            "tags": [
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Bíceps femoral",
+              "Gastrocnemio (cab. corta)"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa isquiotibiales con peso ligero. Top Set: TU SERIE MÁS PESADA — máximo peso con buena técnica. Back Off: baja el peso pero mantén la alta intensidad."
+          },
+          {
+            "id": "semana1_dia5-ex-1",
+            "name": "Hack Squat",
+            "tags": [
+              "Cuádriceps",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Glúteo mayor",
+              "Isquiotibiales"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pies a la anchura de hombros. Baja hasta paralelo o más. Empuja con talones. Top Set: máximo peso con técnica correcta. No debes poder hacer otra rep más."
+          },
+          {
+            "id": "semana1_dia5-ex-2",
+            "name": "Peso muerto rumano con mancuernas",
+            "tags": [
+              "Isquiotibiales",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Glúteo mayor",
+              "Erector espinal"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Bisagra de cadera, espalda recta, piernas semirrectas. Baja las mancuernas siguiendo los muslos. Siente el estiramiento en isquiotibiales. Top Set: máximo esfuerzo."
+          },
+          {
+            "id": "semana1_dia5-ex-3",
+            "name": "Leg Extension (unilateral)",
+            "tags": [
+              "Cuádriceps"
+            ],
+            "muscles": [
+              "Cuádriceps (aislamiento)",
+              "Recto femoral",
+              "Vasto lateral / medial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Realiza repeticiones hasta que no puedas hacer una más. ¡Esfuérzate al máximo! Última serie: llega al límite y realiza todas las reps."
+          },
+          {
+            "id": "semana1_dia5-ex-4",
+            "name": "Patada a 30 grados",
+            "tags": [
+              "Glúteos"
+            ],
+            "muscles": [
+              "Glúteo mayor",
+              "Glúteo medio",
+              "Isquiotibiales (asistencia)"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pierna en ángulo de 30° hacia afuera para máxima activación glútea. Coloca un peso exigente. Realiza reps hasta el máximo. Última serie: llega al límite total."
+          },
+          {
+            "id": "semana1_dia5-ex-5",
+            "name": "Costurera (máquina abductora)",
+            "tags": [
+              "Glúteos",
+              "Abductores"
+            ],
+            "muscles": [
+              "Glúteo medio",
+              "Glúteo menor",
+              "Tensor fascia lata"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Realiza repeticiones hasta el máximo. ¡Esfuérzate al máximo! Última serie: llega al límite absoluto y realiza todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 1
+      },
+      {
+        "id": "semana1_dia6",
+        "shortId": "dia6",
+        "label": "Día 6",
+        "name": "Upper Body C",
+        "title": "🏋️ Upper Body C",
+        "subtitle": "Día 6 · Tren Superior — Espalda, Pecho, Hombros, Tríceps, Bíceps",
+        "badges": [
+          "⏱ 1h 15m",
+          "🔥 Intensidad Alta",
+          "Hombros · Brazos · Espalda · Pecho · Tríceps · Bíceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones de codos",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana1_dia6-ex-0",
+            "name": "Pullover en polea",
+            "tags": [
+              "Espalda",
+              "Pecho"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Pectoral mayor (fibras bajas)",
+              "Serrato anterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Excelente para el estiramiento del dorsal. Mantén brazos ligeramente flexionados. Top Set: TU SERIE MÁS PESADA. Back Off: baja el peso, llega al límite en todas las reps."
+          },
+          {
+            "id": "semana1_dia6-ex-1",
+            "name": "Remo en máquina hammer (espalda alta)",
+            "tags": [
+              "Espalda alta"
+            ],
+            "muscles": [
+              "Trapecio medio",
+              "Romboides",
+              "Deltoides posterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre neutro (hammer). Jala los codos hacia atrás y arriba apretando la espalda alta. Aprieta escápulas al final del movimiento. Top Set: máximo esfuerzo."
+          },
+          {
+            "id": "semana1_dia6-ex-2",
+            "name": "Press inclinado en Smith",
+            "tags": [
+              "Pecho clavicular"
+            ],
+            "muscles": [
+              "Pectoral clavicular",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Banco a 30-45°. La barra Smith guía el movimiento. Top Set: TU SERIE MÁS PESADA. Back Off: baja el peso, mantén alta intensidad, llega al límite de reps."
+          },
+          {
+            "id": "semana1_dia6-ex-3",
+            "name": "Press de hombros en Smith",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides (3 cabezas)",
+              "Trapecio",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Empuja la barra verticalmente. Activa los tres haces del deltoides. Top Set: máximo peso con técnica correcta, no debes poder hacer otra rep. Back Off al límite."
+          },
+          {
+            "id": "semana1_dia6-ex-4",
+            "name": "Extensión de tríceps con soga",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "Cabeza lateral y medial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Separa la soga al final del movimiento para mayor activación. Codos fijos pegados al cuerpo. Coloca un peso exigente. Serie efectiva: máximo esfuerzo. Última serie al límite."
+          },
+          {
+            "id": "semana1_dia6-ex-5",
+            "name": "Curl Martillo con mancuernas",
+            "tags": [
+              "Bíceps",
+              "Braquiorradial"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquiorradial",
+              "Braquial anterior"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre neutro (pulgares arriba). Activa mejor el braquiorradial. Serie efectiva: peso exigente, máximo esfuerzo. Última serie: llega al límite y realiza todas las reps."
+          },
+          {
+            "id": "semana1_dia6-ex-6",
+            "name": "Elevaciones en Y en polea",
+            "tags": [
+              "Hombros post.",
+              "Trapecio"
+            ],
+            "muscles": [
+              "Deltoides posterior",
+              "Trapecio medio e inferior",
+              "Romboides"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Forma una \"Y\" con los brazos al elevarlos. Activa deltoides posterior y trapecio inferior. Serie efectiva: peso exigente, máximo esfuerzo. Última serie: llega al límite total."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "semana2",
+    "number": 2,
+    "title": "Semana 2 — Plan de Entrenamiento",
+    "subtitle": "Programa completo · 5 días de entrenamiento",
+    "stats": [
+      {
+        "value": "5",
+        "label": "Días"
+      },
+      {
+        "value": "~6h",
+        "label": "Volumen total"
+      },
+      {
+        "value": "Alto",
+        "label": "Intensidad"
+      },
+      {
+        "value": "3+4",
+        "label": "Upper + Lower"
+      }
+    ],
+    "days": [
+      {
+        "id": "semana2_dia1",
+        "shortId": "dia1",
+        "label": "Día 1",
+        "name": "Upper Body A",
+        "title": "🏋️ Upper Body A",
+        "subtitle": "Día 1 · Tren Superior — Pecho, Espalda, Hombros, Brazos",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Hombros · Pecho · Espalda · Bíceps · Tríceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana2_dia1-ex-0",
+            "name": "High-Low Fly",
+            "tags": [
+              "Pecho",
+              "Hombros ant."
+            ],
+            "muscles": [
+              "Pectoral mayor",
+              "Deltoides anterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: peso ligero para activar sin agotar. Aprox: súbete al peso de tus series efectivas. Top Set: TU SERIE MÁS PESADA — máximo peso con buena técnica, no debes poder hacer otra rep. Back Off: baja el peso pero mantén alta intensidad."
+          },
+          {
+            "id": "semana2_dia1-ex-1",
+            "name": "Press inclinado en Smith",
+            "tags": [
+              "Pecho clavicular",
+              "Hombros"
+            ],
+            "muscles": [
+              "Pectoral clavicular",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Aplica la misma progresión de 4 series. En el Top Set usa el máximo peso que puedas manejar con buena técnica. El Back Off baja el peso pero llega al límite realizando todas las reps que puedas."
+          },
+          {
+            "id": "semana2_dia1-ex-2",
+            "name": "Remo barra T (agarre abierto)",
+            "tags": [
+              "Espalda"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Romboides",
+              "Trapecio medio"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal Aprox Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre ancho, codos hacia afuera. Jala hasta el pecho, aprieta escápulas en el punto máximo. Top Set: máximo esfuerzo con técnica impecable."
+          },
+          {
+            "id": "semana2_dia1-ex-3",
+            "name": "Jalón abierto en máquina",
+            "tags": [
+              "Espalda",
+              "Bíceps"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Redondo mayor",
+              "Bíceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre ancho. Jala hacia el pecho con los codos apuntando hacia abajo y afuera. Mantén pecho arriba durante todo el movimiento."
+          },
+          {
+            "id": "semana2_dia1-ex-4",
+            "name": "Elevaciones laterales en polea (unilateral)",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides lateral",
+              "Supraespinoso"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps/lado",
+            "details": "Cal: 10-15 Serie ef. 1: 10-15 Serie ef. 2: 8-15",
+            "rest": "0:20 / 1:00",
+            "notes": "Series efectivas: máximo esfuerzo, no puedas hacer otra rep. Última serie: llega al límite y realiza todas las reps que puedas apuntando al rango indicado."
+          },
+          {
+            "id": "semana2_dia1-ex-5",
+            "name": "Curl de bíceps en polea",
+            "tags": [
+              "Bíceps"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquial anterior"
+            ],
+            "sets": "3",
+            "reps": "10–15 reps",
+            "details": "Cal: 10-15 Serie ef: máx. esfuerzo Última serie",
+            "rest": "0:30 / 2:00",
+            "notes": "Serie efectiva: Máximo esfuerzo ¡No debes poder hacer otra repetición más! Última serie: llega al límite y realiza todas las reps que puedas."
+          },
+          {
+            "id": "semana2_dia1-ex-6",
+            "name": "Extensión de tríceps con barra",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "(3 cabezas)"
+            ],
+            "sets": "3",
+            "reps": "7–15 reps",
+            "details": "Cal: 10-15 Serie ef: 7-12 Última serie: 7-12",
+            "rest": "0:30 / 2:00",
+            "notes": "Serie efectiva: Máximo esfuerzo. ¡No debes poder hacer otra rep más! Última serie: llega al límite y realiza todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 2
+      },
+      {
+        "id": "semana2_dia2",
+        "shortId": "dia2",
+        "label": "Día 2",
+        "name": "Lower Body A",
+        "title": "🦵 Lower Body A",
+        "subtitle": "Día 2 · Tren Inferior — Cuádriceps, Isquiotibiales, Pantorrillas, Glúteos",
+        "badges": [
+          "⏱ 1h 15m",
+          "🔥 Intensidad Alta",
+          "Piernas · Glúteos · Pantorrillas · Abs"
+        ],
+        "warmups": [
+          {
+            "name": "Patadas frontales",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Floor Touches",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Glute Bridge",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Sentadillas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana2_dia2-ex-0",
+            "name": "Press de pantorrillas",
+            "tags": [
+              "Pantorrillas"
+            ],
+            "muscles": [
+              "Gastrocnemio",
+              "Sóleo"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 10-15 Aprox: 10-15 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa sin agotar. Aprox: sube al peso de trabajo. Serie efectiva: Máximo esfuerzo ¡No debes poder hacer otra rep! Última serie: llega al límite."
+          },
+          {
+            "id": "semana2_dia2-ex-1",
+            "name": "Leg Press",
+            "tags": [
+              "Cuádriceps",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Glúteo mayor",
+              "Isquiotibiales"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 9-12 Aprox: 9-12 Top Set: 7-10 Back Off: 9-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pies a la anchura de hombros en la plataforma. Baja hasta que los muslos queden paralelos al piso. Empuja con los talones. Top Set: máximo peso con técnica correcta."
+          },
+          {
+            "id": "semana2_dia2-ex-2",
+            "name": "Leg Extension",
+            "tags": [
+              "Cuádriceps"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Recto femoral"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Extiende completamente la pierna en cada rep. Aprieta el cuádriceps en el punto máximo. Top Set: máximo peso con técnica correcta."
+          },
+          {
+            "id": "semana2_dia2-ex-3",
+            "name": "Leg Curl Sentado",
+            "tags": [
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Bíceps femoral",
+              "Semimembranoso"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa los isquiotibiales con peso ligero. Aprox: sube al peso de trabajo. Top Set: máximo peso posible con buena técnica. Back Off: baja el peso, apunta al rango indicado."
+          },
+          {
+            "id": "semana2_dia2-ex-4",
+            "name": "Hip Thrust en Smith",
+            "tags": [
+              "Glúteos",
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Glúteo mayor",
+              "Isquiotibiales",
+              "Erector espinal"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Espalda apoyada en el banco, barra sobre caderas. Empuja las caderas hacia arriba apretando glúteos al máximo. Top Set: máximo peso con extensión completa de cadera."
+          },
+          {
+            "id": "semana2_dia2-ex-5",
+            "name": "Aductor en máquina",
+            "tags": [
+              "Aductores",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Aductor mayor",
+              "Aductor largo",
+              "Gracilis"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Cierra las piernas contrayendo los aductores al máximo. Top Set: máximo esfuerzo, no debes poder hacer otra rep. Última serie: llega al límite total."
+          },
+          {
+            "id": "semana2_dia2-ex-6",
+            "name": "Crunch declinado",
+            "tags": [
+              "Abdominales"
+            ],
+            "muscles": [
+              "Recto abdominal",
+              "Oblicuos"
+            ],
+            "sets": "3",
+            "reps": "10–15 reps",
+            "details": "Cal: 10-15 Serie ef: máx. esfuerzo Última serie",
+            "rest": "1:30",
+            "notes": "En banco declinado. Sube controlado y baja despacio. Aprieta los abdominales en el punto de máxima contracción. Última serie: llega al límite realizando todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 2
+      },
+      {
+        "id": "semana2_dia3",
+        "shortId": "dia3",
+        "label": "Día 3",
+        "name": "Upper Body B",
+        "title": "💪 Upper Body B",
+        "subtitle": "Día 3 · Tren Superior — Pecho, Espalda, Hombros, Tríceps, Bíceps",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Hombros · Brazos · Espalda · Pecho · Tríceps · Bíceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones de codos",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana2_dia3-ex-0",
+            "name": "Press plano en máquina",
+            "tags": [
+              "Pecho",
+              "Hombros"
+            ],
+            "muscles": [
+              "Pectoral mayor",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa pecho con peso ligero. Top Set: TU SERIE MÁS PESADA — máximo peso con técnica. Back Off: baja el peso, mantén alta intensidad, llega al límite."
+          },
+          {
+            "id": "semana2_dia3-ex-1",
+            "name": "Remo en polea unilateral",
+            "tags": [
+              "Espalda",
+              "Bíceps"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Romboides",
+              "Bíceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Trabaja un lado a la vez. Jala el codo hacia atrás y aprieta la escápula. Top Set: máximo peso con buena técnica. No debes poder hacer otra rep más."
+          },
+          {
+            "id": "semana2_dia3-ex-2",
+            "name": "Kelso Shrugs con mancuernas",
+            "tags": [
+              "Trapecio"
+            ],
+            "muscles": [
+              "Trapecio medio",
+              "Romboides",
+              "Espalda alta"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Retracción de escápulas con ligera inclinación hacia adelante. Aprieta al máximo en el punto de contracción. Mantén la técnica en todas las series."
+          },
+          {
+            "id": "semana2_dia3-ex-3",
+            "name": "Elevaciones laterales con mancuernas (sentado)",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides lateral",
+              "Deltoides anterior",
+              "Supraespinoso"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Sentado para eliminar impulso. Sube hasta la altura de los hombros con codos ligeramente flexionados. Top Set: máximo esfuerzo, no puedas hacer otra rep."
+          },
+          {
+            "id": "semana2_dia3-ex-4",
+            "name": "Extensión de tríceps sobre la cabeza",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "Cabeza larga (estiramiento máximo)"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: máx. esfuerzo Última serie",
+            "rest": "0:30 / 2:00",
+            "notes": "Codos pegados a la cabeza, baja la barra detrás de la nuca. Estiramiento completo de la cabeza larga del tríceps. Máximo esfuerzo en series efectivas."
+          },
+          {
+            "id": "semana2_dia3-ex-5",
+            "name": "Curl de bíceps con barra Z",
+            "tags": [
+              "Bíceps"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquial anterior",
+              "Braquiorradial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre en barra EZ reduce tensión en muñecas. Codos fijos a los costados. Serie efectiva: Máximo esfuerzo. Última serie: llega al límite realizando todas las reps."
+          },
+          {
+            "id": "semana2_dia3-ex-6",
+            "name": "Reverse Fly en polea",
+            "tags": [
+              "Hombros post."
+            ],
+            "muscles": [
+              "Deltoides posterior",
+              "Romboides",
+              "Infraespinoso"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Ligera inclinación hacia adelante. Abre los brazos hacia atrás apretando el deltoides posterior. Controla el movimiento excéntrico. Última serie al límite."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 2
+      },
+      {
+        "id": "semana2_dia4",
+        "shortId": "dia4",
+        "label": "Día 4",
+        "name": "Descanso",
+        "title": "Día 4 — Descanso Activo",
+        "subtitle": "El descanso es parte del entrenamiento. Puedes realizar caminata ligera, movilidad o stretching. Hidratación y nutrición adecuada para recuperarte al 100% para el Día 5.",
+        "badges": [],
+        "warmups": [],
+        "exercises": [],
+        "isRest": true,
+        "weekIndex": 2
+      },
+      {
+        "id": "semana2_dia5",
+        "shortId": "dia5",
+        "label": "Día 5",
+        "name": "Lower Body B",
+        "title": "🦵 Lower Body B",
+        "subtitle": "Día 5 · Tren Inferior — Isquiotibiales, Cuádriceps, Glúteos, Espalda Baja",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Piernas · Espalda Baja · Glúteos · Abs · Pantorrillas"
+        ],
+        "warmups": [
+          {
+            "name": "Patadas frontales",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Floor Touches",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Glute Bridge",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Sentadillas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana2_dia5-ex-0",
+            "name": "Leg Curl Tumbado",
+            "tags": [
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Bíceps femoral",
+              "Gastrocnemio (cab. corta)"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa isquiotibiales con peso ligero. Top Set: TU SERIE MÁS PESADA — máximo peso con buena técnica. Back Off: baja el peso pero mantén la alta intensidad."
+          },
+          {
+            "id": "semana2_dia5-ex-1",
+            "name": "Hack Squat",
+            "tags": [
+              "Cuádriceps",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Glúteo mayor",
+              "Isquiotibiales"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pies a la anchura de hombros. Baja hasta paralelo o más. Empuja con talones. Top Set: máximo peso con técnica correcta. No debes poder hacer otra rep más."
+          },
+          {
+            "id": "semana2_dia5-ex-2",
+            "name": "Peso muerto rumano con mancuernas",
+            "tags": [
+              "Isquiotibiales",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Glúteo mayor",
+              "Erector espinal"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Bisagra de cadera, espalda recta, piernas semirrectas. Baja las mancuernas siguiendo los muslos. Siente el estiramiento en isquiotibiales. Top Set: máximo esfuerzo."
+          },
+          {
+            "id": "semana2_dia5-ex-3",
+            "name": "Leg Extension (unilateral)",
+            "tags": [
+              "Cuádriceps"
+            ],
+            "muscles": [
+              "Cuádriceps (aislamiento)",
+              "Recto femoral",
+              "Vasto lateral / medial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Realiza repeticiones hasta que no puedas hacer una más. ¡Esfuérzate al máximo! Última serie: llega al límite y realiza todas las reps."
+          },
+          {
+            "id": "semana2_dia5-ex-4",
+            "name": "Patada a 30 grados",
+            "tags": [
+              "Glúteos"
+            ],
+            "muscles": [
+              "Glúteo mayor",
+              "Glúteo medio",
+              "Isquiotibiales (asistencia)"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pierna en ángulo de 30° hacia afuera para máxima activación glútea. Coloca un peso exigente. Realiza reps hasta el máximo. Última serie: llega al límite total."
+          },
+          {
+            "id": "semana2_dia5-ex-5",
+            "name": "Costurera (máquina abductora)",
+            "tags": [
+              "Glúteos",
+              "Abductores"
+            ],
+            "muscles": [
+              "Glúteo medio",
+              "Glúteo menor",
+              "Tensor fascia lata"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Realiza repeticiones hasta el máximo. ¡Esfuérzate al máximo! Última serie: llega al límite absoluto y realiza todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 2
+      },
+      {
+        "id": "semana2_dia6",
+        "shortId": "dia6",
+        "label": "Día 6",
+        "name": "Upper Body C",
+        "title": "🏋️ Upper Body C",
+        "subtitle": "Día 6 · Tren Superior — Espalda, Pecho, Hombros, Tríceps, Bíceps",
+        "badges": [
+          "⏱ 1h 15m",
+          "🔥 Intensidad Alta",
+          "Hombros · Brazos · Espalda · Pecho · Tríceps · Bíceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones de codos",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana2_dia6-ex-0",
+            "name": "Pullover en polea",
+            "tags": [
+              "Espalda",
+              "Pecho"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Pectoral mayor (fibras bajas)",
+              "Serrato anterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Excelente para el estiramiento del dorsal. Mantén brazos ligeramente flexionados. Top Set: TU SERIE MÁS PESADA. Back Off: baja el peso, llega al límite en todas las reps."
+          },
+          {
+            "id": "semana2_dia6-ex-1",
+            "name": "Remo en máquina hammer (espalda alta)",
+            "tags": [
+              "Espalda alta"
+            ],
+            "muscles": [
+              "Trapecio medio",
+              "Romboides",
+              "Deltoides posterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre neutro (hammer). Jala los codos hacia atrás y arriba apretando la espalda alta. Aprieta escápulas al final del movimiento. Top Set: máximo esfuerzo."
+          },
+          {
+            "id": "semana2_dia6-ex-2",
+            "name": "Press inclinado en Smith",
+            "tags": [
+              "Pecho clavicular"
+            ],
+            "muscles": [
+              "Pectoral clavicular",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Banco a 30-45°. La barra Smith guía el movimiento. Top Set: TU SERIE MÁS PESADA. Back Off: baja el peso, mantén alta intensidad, llega al límite de reps."
+          },
+          {
+            "id": "semana2_dia6-ex-3",
+            "name": "Press de hombros en Smith",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides (3 cabezas)",
+              "Trapecio",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Empuja la barra verticalmente. Activa los tres haces del deltoides. Top Set: máximo peso con técnica correcta, no debes poder hacer otra rep. Back Off al límite."
+          },
+          {
+            "id": "semana2_dia6-ex-4",
+            "name": "Extensión de tríceps con soga",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "Cabeza lateral y medial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Separa la soga al final del movimiento para mayor activación. Codos fijos pegados al cuerpo. Coloca un peso exigente. Serie efectiva: máximo esfuerzo. Última serie al límite."
+          },
+          {
+            "id": "semana2_dia6-ex-5",
+            "name": "Curl Martillo con mancuernas",
+            "tags": [
+              "Bíceps",
+              "Braquiorradial"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquiorradial",
+              "Braquial anterior"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre neutro (pulgares arriba). Activa mejor el braquiorradial. Serie efectiva: peso exigente, máximo esfuerzo. Última serie: llega al límite y realiza todas las reps."
+          },
+          {
+            "id": "semana2_dia6-ex-6",
+            "name": "Elevaciones en Y en polea",
+            "tags": [
+              "Hombros post.",
+              "Trapecio"
+            ],
+            "muscles": [
+              "Deltoides posterior",
+              "Trapecio medio e inferior",
+              "Romboides"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Forma una \"Y\" con los brazos al elevarlos. Activa deltoides posterior y trapecio inferior. Serie efectiva: peso exigente, máximo esfuerzo. Última serie: llega al límite total."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "semana3",
+    "number": 3,
+    "title": "Semana 3 — Plan de Entrenamiento",
+    "subtitle": "Programa completo · 5 días de entrenamiento",
+    "stats": [
+      {
+        "value": "5",
+        "label": "Días"
+      },
+      {
+        "value": "~6h",
+        "label": "Volumen total"
+      },
+      {
+        "value": "Alto",
+        "label": "Intensidad"
+      },
+      {
+        "value": "3+4",
+        "label": "Upper + Lower"
+      }
+    ],
+    "days": [
+      {
+        "id": "semana3_dia1",
+        "shortId": "dia1",
+        "label": "Día 1",
+        "name": "Upper Body A",
+        "title": "🏋️ Upper Body A",
+        "subtitle": "Día 1 · Tren Superior — Pecho, Espalda, Hombros, Brazos",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Hombros · Pecho · Espalda · Bíceps · Tríceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana3_dia1-ex-0",
+            "name": "High-Low Fly",
+            "tags": [
+              "Pecho",
+              "Hombros ant."
+            ],
+            "muscles": [
+              "Pectoral mayor",
+              "Deltoides anterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: peso ligero para activar sin agotar. Aprox: súbete al peso de tus series efectivas. Top Set: TU SERIE MÁS PESADA — máximo peso con buena técnica, no debes poder hacer otra rep. Back Off: baja el peso pero mantén alta intensidad."
+          },
+          {
+            "id": "semana3_dia1-ex-1",
+            "name": "Press inclinado en Smith",
+            "tags": [
+              "Pecho clavicular",
+              "Hombros"
+            ],
+            "muscles": [
+              "Pectoral clavicular",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Aplica la misma progresión de 4 series. En el Top Set usa el máximo peso que puedas manejar con buena técnica. El Back Off baja el peso pero llega al límite realizando todas las reps que puedas."
+          },
+          {
+            "id": "semana3_dia1-ex-2",
+            "name": "Remo barra T (agarre abierto)",
+            "tags": [
+              "Espalda"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Romboides",
+              "Trapecio medio"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal Aprox Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre ancho, codos hacia afuera. Jala hasta el pecho, aprieta escápulas en el punto máximo. Top Set: máximo esfuerzo con técnica impecable."
+          },
+          {
+            "id": "semana3_dia1-ex-3",
+            "name": "Jalón abierto en máquina",
+            "tags": [
+              "Espalda",
+              "Bíceps"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Redondo mayor",
+              "Bíceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre ancho. Jala hacia el pecho con los codos apuntando hacia abajo y afuera. Mantén pecho arriba durante todo el movimiento."
+          },
+          {
+            "id": "semana3_dia1-ex-4",
+            "name": "Elevaciones laterales en polea (unilateral)",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides lateral",
+              "Supraespinoso"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps/lado",
+            "details": "Cal: 10-15 Serie ef. 1: 10-15 Serie ef. 2: 8-15",
+            "rest": "0:20 / 1:00",
+            "notes": "Series efectivas: máximo esfuerzo, no puedas hacer otra rep. Última serie: llega al límite y realiza todas las reps que puedas apuntando al rango indicado."
+          },
+          {
+            "id": "semana3_dia1-ex-5",
+            "name": "Curl de bíceps en polea",
+            "tags": [
+              "Bíceps"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquial anterior"
+            ],
+            "sets": "3",
+            "reps": "10–15 reps",
+            "details": "Cal: 10-15 Serie ef: máx. esfuerzo Última serie",
+            "rest": "0:30 / 2:00",
+            "notes": "Serie efectiva: Máximo esfuerzo ¡No debes poder hacer otra repetición más! Última serie: llega al límite y realiza todas las reps que puedas."
+          },
+          {
+            "id": "semana3_dia1-ex-6",
+            "name": "Extensión de tríceps con barra",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "(3 cabezas)"
+            ],
+            "sets": "3",
+            "reps": "7–15 reps",
+            "details": "Cal: 10-15 Serie ef: 7-12 Última serie: 7-12",
+            "rest": "0:30 / 2:00",
+            "notes": "Serie efectiva: Máximo esfuerzo. ¡No debes poder hacer otra rep más! Última serie: llega al límite y realiza todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 3
+      },
+      {
+        "id": "semana3_dia2",
+        "shortId": "dia2",
+        "label": "Día 2",
+        "name": "Lower Body A",
+        "title": "🦵 Lower Body A",
+        "subtitle": "Día 2 · Tren Inferior — Cuádriceps, Isquiotibiales, Pantorrillas, Glúteos",
+        "badges": [
+          "⏱ 1h 15m",
+          "🔥 Intensidad Alta",
+          "Piernas · Glúteos · Pantorrillas · Abs"
+        ],
+        "warmups": [
+          {
+            "name": "Patadas frontales",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Floor Touches",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Glute Bridge",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Sentadillas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana3_dia2-ex-0",
+            "name": "Press de pantorrillas",
+            "tags": [
+              "Pantorrillas"
+            ],
+            "muscles": [
+              "Gastrocnemio",
+              "Sóleo"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 10-15 Aprox: 10-15 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa sin agotar. Aprox: sube al peso de trabajo. Serie efectiva: Máximo esfuerzo ¡No debes poder hacer otra rep! Última serie: llega al límite."
+          },
+          {
+            "id": "semana3_dia2-ex-1",
+            "name": "Leg Press",
+            "tags": [
+              "Cuádriceps",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Glúteo mayor",
+              "Isquiotibiales"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 9-12 Aprox: 9-12 Top Set: 7-10 Back Off: 9-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pies a la anchura de hombros en la plataforma. Baja hasta que los muslos queden paralelos al piso. Empuja con los talones. Top Set: máximo peso con técnica correcta."
+          },
+          {
+            "id": "semana3_dia2-ex-2",
+            "name": "Leg Extension",
+            "tags": [
+              "Cuádriceps"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Recto femoral"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Extiende completamente la pierna en cada rep. Aprieta el cuádriceps en el punto máximo. Top Set: máximo peso con técnica correcta. Back Off (Rest Pause): realiza las reps indicadas, descansa 15–20 seg sin soltar el peso, y vuelve a hacer todas las reps que puedas con el mismo peso."
+          },
+          {
+            "id": "semana3_dia2-ex-3",
+            "name": "Leg Curl Sentado",
+            "tags": [
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Bíceps femoral",
+              "Semimembranoso"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa los isquiotibiales con peso ligero. Aprox: sube al peso de trabajo. Top Set: máximo peso posible con buena técnica. Back Off: baja el peso, apunta al rango indicado."
+          },
+          {
+            "id": "semana3_dia2-ex-4",
+            "name": "Hip Thrust en Smith",
+            "tags": [
+              "Glúteos",
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Glúteo mayor",
+              "Isquiotibiales",
+              "Erector espinal"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Espalda apoyada en el banco, barra sobre caderas. Empuja las caderas hacia arriba apretando glúteos al máximo. Top Set: máximo peso con extensión completa de cadera."
+          },
+          {
+            "id": "semana3_dia2-ex-5",
+            "name": "Aductor en máquina",
+            "tags": [
+              "Aductores",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Aductor mayor",
+              "Aductor largo",
+              "Gracilis"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Cierra las piernas contrayendo los aductores al máximo. Top Set: máximo esfuerzo, no debes poder hacer otra rep. Última serie: llega al límite total."
+          },
+          {
+            "id": "semana3_dia2-ex-6",
+            "name": "Crunch declinado",
+            "tags": [
+              "Abdominales"
+            ],
+            "muscles": [
+              "Recto abdominal",
+              "Oblicuos"
+            ],
+            "sets": "3",
+            "reps": "10–15 reps",
+            "details": "Cal: 10-15 Serie ef: máx. esfuerzo Última serie",
+            "rest": "1:30",
+            "notes": "En banco declinado. Sube controlado y baja despacio. Aprieta los abdominales en el punto de máxima contracción. Última serie: llega al límite realizando todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 3
+      },
+      {
+        "id": "semana3_dia3",
+        "shortId": "dia3",
+        "label": "Día 3",
+        "name": "Upper Body B",
+        "title": "💪 Upper Body B",
+        "subtitle": "Día 3 · Tren Superior — Pecho, Espalda, Hombros, Tríceps, Bíceps",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Hombros · Brazos · Espalda · Pecho · Tríceps · Bíceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones de codos",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana3_dia3-ex-0",
+            "name": "Press plano en máquina",
+            "tags": [
+              "Pecho",
+              "Hombros"
+            ],
+            "muscles": [
+              "Pectoral mayor",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa pecho con peso ligero. Top Set: TU SERIE MÁS PESADA — máximo peso con técnica. Back Off: baja el peso, mantén alta intensidad, llega al límite."
+          },
+          {
+            "id": "semana3_dia3-ex-1",
+            "name": "Remo en polea unilateral",
+            "tags": [
+              "Espalda",
+              "Bíceps"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Romboides",
+              "Bíceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Trabaja un lado a la vez. Jala el codo hacia atrás y aprieta la escápula. Top Set: máximo peso con buena técnica. No debes poder hacer otra rep más."
+          },
+          {
+            "id": "semana3_dia3-ex-2",
+            "name": "Kelso Shrugs con mancuernas",
+            "tags": [
+              "Trapecio"
+            ],
+            "muscles": [
+              "Trapecio medio",
+              "Romboides",
+              "Espalda alta"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Retracción de escápulas con ligera inclinación hacia adelante. Aprieta al máximo en el punto de contracción. Mantén la técnica en todas las series."
+          },
+          {
+            "id": "semana3_dia3-ex-3",
+            "name": "Elevaciones laterales con mancuernas (sentado)",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides lateral",
+              "Deltoides anterior",
+              "Supraespinoso"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Sentado para eliminar impulso. Sube hasta la altura de los hombros con codos ligeramente flexionados. Top Set: máximo esfuerzo, no puedas hacer otra rep."
+          },
+          {
+            "id": "semana3_dia3-ex-4",
+            "name": "Extensión de tríceps sobre la cabeza",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "Cabeza larga (estiramiento máximo)"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: máx. esfuerzo Última serie",
+            "rest": "0:30 / 2:00",
+            "notes": "Codos pegados a la cabeza, baja la barra detrás de la nuca. Estiramiento completo de la cabeza larga del tríceps. Máximo esfuerzo en series efectivas."
+          },
+          {
+            "id": "semana3_dia3-ex-5",
+            "name": "Curl de bíceps con barra Z",
+            "tags": [
+              "Bíceps"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquial anterior",
+              "Braquiorradial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre en barra EZ reduce tensión en muñecas. Codos fijos a los costados. Serie efectiva: Máximo esfuerzo. Última serie: llega al límite realizando todas las reps."
+          },
+          {
+            "id": "semana3_dia3-ex-6",
+            "name": "Reverse Fly en polea",
+            "tags": [
+              "Hombros post."
+            ],
+            "muscles": [
+              "Deltoides posterior",
+              "Romboides",
+              "Infraespinoso"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Ligera inclinación hacia adelante. Abre los brazos hacia atrás apretando el deltoides posterior. Controla el movimiento excéntrico. Última serie al límite."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 3
+      },
+      {
+        "id": "semana3_dia4",
+        "shortId": "dia4",
+        "label": "Día 4",
+        "name": "Descanso",
+        "title": "Día 4 — Descanso Activo",
+        "subtitle": "El descanso es parte del entrenamiento. Puedes realizar caminata ligera, movilidad o stretching. Hidratación y nutrición adecuada para recuperarte al 100% para el Día 5.",
+        "badges": [],
+        "warmups": [],
+        "exercises": [],
+        "isRest": true,
+        "weekIndex": 3
+      },
+      {
+        "id": "semana3_dia5",
+        "shortId": "dia5",
+        "label": "Día 5",
+        "name": "Lower Body B",
+        "title": "🦵 Lower Body B",
+        "subtitle": "Día 5 · Tren Inferior — Isquiotibiales, Cuádriceps, Glúteos, Espalda Baja",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Piernas · Espalda Baja · Glúteos · Abs · Pantorrillas"
+        ],
+        "warmups": [
+          {
+            "name": "Patadas frontales",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Floor Touches",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Glute Bridge",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Sentadillas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana3_dia5-ex-0",
+            "name": "Leg Curl Tumbado",
+            "tags": [
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Bíceps femoral",
+              "Gastrocnemio (cab. corta)"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa isquiotibiales con peso ligero. Top Set: TU SERIE MÁS PESADA — máximo peso con buena técnica. Back Off: baja el peso pero mantén la alta intensidad."
+          },
+          {
+            "id": "semana3_dia5-ex-1",
+            "name": "Hack Squat",
+            "tags": [
+              "Cuádriceps",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Glúteo mayor",
+              "Isquiotibiales"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pies a la anchura de hombros. Baja hasta paralelo o más. Empuja con talones. Top Set: máximo peso con técnica correcta. No debes poder hacer otra rep más."
+          },
+          {
+            "id": "semana3_dia5-ex-2",
+            "name": "Peso muerto rumano con mancuernas",
+            "tags": [
+              "Isquiotibiales",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Glúteo mayor",
+              "Erector espinal"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Bisagra de cadera, espalda recta, piernas semirrectas. Baja las mancuernas siguiendo los muslos. Siente el estiramiento en isquiotibiales. Top Set: máximo esfuerzo."
+          },
+          {
+            "id": "semana3_dia5-ex-3",
+            "name": "Leg Extension (unilateral)",
+            "tags": [
+              "Cuádriceps"
+            ],
+            "muscles": [
+              "Cuádriceps (aislamiento)",
+              "Recto femoral",
+              "Vasto lateral / medial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Realiza repeticiones hasta que no puedas hacer una más. ¡Esfuérzate al máximo! Última serie: llega al límite y realiza todas las reps."
+          },
+          {
+            "id": "semana3_dia5-ex-4",
+            "name": "Patada a 30 grados",
+            "tags": [
+              "Glúteos"
+            ],
+            "muscles": [
+              "Glúteo mayor",
+              "Glúteo medio",
+              "Isquiotibiales (asistencia)"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pierna en ángulo de 30° hacia afuera para máxima activación glútea. Coloca un peso exigente. Realiza reps hasta el máximo. Última serie: llega al límite total."
+          },
+          {
+            "id": "semana3_dia5-ex-5",
+            "name": "Costurera (máquina abductora)",
+            "tags": [
+              "Glúteos",
+              "Abductores"
+            ],
+            "muscles": [
+              "Glúteo medio",
+              "Glúteo menor",
+              "Tensor fascia lata"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa los abductores y glúteo medio. Aprox: sube al peso de trabajo. Top Set: máximo peso con buena técnica. Back Off: mantén la intensidad, llega al límite absoluto con todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 3
+      },
+      {
+        "id": "semana3_dia6",
+        "shortId": "dia6",
+        "label": "Día 6",
+        "name": "Upper Body C",
+        "title": "🏋️ Upper Body C",
+        "subtitle": "Día 6 · Tren Superior — Espalda, Pecho, Hombros, Tríceps, Bíceps",
+        "badges": [
+          "⏱ 1h 15m",
+          "🔥 Intensidad Alta",
+          "Hombros · Brazos · Espalda · Pecho · Tríceps · Bíceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones de codos",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana3_dia6-ex-0",
+            "name": "Pullover en polea",
+            "tags": [
+              "Espalda",
+              "Pecho"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Pectoral mayor (fibras bajas)",
+              "Serrato anterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Excelente para el estiramiento del dorsal. Mantén brazos ligeramente flexionados. Top Set: TU SERIE MÁS PESADA. Back Off: baja el peso, llega al límite en todas las reps."
+          },
+          {
+            "id": "semana3_dia6-ex-1",
+            "name": "Remo en máquina hammer (espalda alta)",
+            "tags": [
+              "Espalda alta"
+            ],
+            "muscles": [
+              "Trapecio medio",
+              "Romboides",
+              "Deltoides posterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre neutro (hammer). Jala los codos hacia atrás y arriba apretando la espalda alta. Aprieta escápulas al final del movimiento. Top Set: máximo esfuerzo."
+          },
+          {
+            "id": "semana3_dia6-ex-2",
+            "name": "Press inclinado en Smith",
+            "tags": [
+              "Pecho clavicular"
+            ],
+            "muscles": [
+              "Pectoral clavicular",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Banco a 30-45°. La barra Smith guía el movimiento. Top Set: TU SERIE MÁS PESADA. Back Off: baja el peso, mantén alta intensidad, llega al límite de reps."
+          },
+          {
+            "id": "semana3_dia6-ex-3",
+            "name": "Press de hombros en Smith",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides (3 cabezas)",
+              "Trapecio",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Empuja la barra verticalmente. Activa los tres haces del deltoides. Top Set: máximo peso con técnica correcta, no debes poder hacer otra rep. Back Off al límite."
+          },
+          {
+            "id": "semana3_dia6-ex-4",
+            "name": "Extensión de tríceps con soga",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "Cabeza lateral y medial"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Separa la soga al final del movimiento para mayor activación. Codos fijos pegados al cuerpo. Cal: activa sin agotar. Top Set: máximo peso con buena técnica. Back Off: mantén intensidad al límite."
+          },
+          {
+            "id": "semana3_dia6-ex-5",
+            "name": "Curl Martillo con mancuernas",
+            "tags": [
+              "Bíceps",
+              "Braquiorradial"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquiorradial",
+              "Braquial anterior"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre neutro (pulgares arriba). Activa mejor el braquiorradial. Serie efectiva: peso exigente, máximo esfuerzo. Última serie: llega al límite y realiza todas las reps."
+          },
+          {
+            "id": "semana3_dia6-ex-6",
+            "name": "Elevaciones en Y en polea",
+            "tags": [
+              "Hombros post.",
+              "Trapecio"
+            ],
+            "muscles": [
+              "Deltoides posterior",
+              "Trapecio medio e inferior",
+              "Romboides"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Forma una \"Y\" con los brazos al elevarlos. Activa deltoides posterior y trapecio inferior. Cal: activa con peso ligero. Top Set: máximo esfuerzo, no debes poder hacer otra rep. Back Off: llega al límite total."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 3
+      }
+    ]
+  },
+  {
+    "id": "semana4",
+    "number": 4,
+    "title": "Semana 4 — Plan de Entrenamiento",
+    "subtitle": "Programa completo · 5 días de entrenamiento",
+    "stats": [
+      {
+        "value": "5",
+        "label": "Días"
+      },
+      {
+        "value": "~6h",
+        "label": "Volumen total"
+      },
+      {
+        "value": "Alto",
+        "label": "Intensidad"
+      },
+      {
+        "value": "3+4",
+        "label": "Upper + Lower"
+      }
+    ],
+    "days": [
+      {
+        "id": "semana4_dia1",
+        "shortId": "dia1",
+        "label": "Día 1",
+        "name": "Upper Body A",
+        "title": "🏋️ Upper Body A",
+        "subtitle": "Día 1 · Tren Superior — Pecho, Espalda, Hombros, Brazos",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Hombros · Pecho · Espalda · Bíceps · Tríceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana4_dia1-ex-0",
+            "name": "High-Low Fly",
+            "tags": [
+              "Pecho",
+              "Hombros ant."
+            ],
+            "muscles": [
+              "Pectoral mayor",
+              "Deltoides anterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: peso ligero para activar sin agotar. Aprox: súbete al peso de tus series efectivas. Top Set: TU SERIE MÁS PESADA — máximo peso con buena técnica, no debes poder hacer otra rep. Back Off: baja el peso pero mantén alta intensidad."
+          },
+          {
+            "id": "semana4_dia1-ex-1",
+            "name": "Press inclinado en Smith",
+            "tags": [
+              "Pecho clavicular",
+              "Hombros"
+            ],
+            "muscles": [
+              "Pectoral clavicular",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Aplica la misma progresión de 4 series. En el Top Set usa el máximo peso que puedas manejar con buena técnica. El Back Off baja el peso pero llega al límite realizando todas las reps que puedas."
+          },
+          {
+            "id": "semana4_dia1-ex-2",
+            "name": "Remo barra T (agarre abierto)",
+            "tags": [
+              "Espalda"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Romboides",
+              "Trapecio medio"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal Aprox Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre ancho, codos hacia afuera. Jala hasta el pecho, aprieta escápulas en el punto máximo. Top Set: máximo esfuerzo con técnica impecable."
+          },
+          {
+            "id": "semana4_dia1-ex-3",
+            "name": "Jalón abierto en máquina",
+            "tags": [
+              "Espalda",
+              "Bíceps"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Redondo mayor",
+              "Bíceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre ancho. Jala hacia el pecho con los codos apuntando hacia abajo y afuera. Mantén pecho arriba durante todo el movimiento."
+          },
+          {
+            "id": "semana4_dia1-ex-4",
+            "name": "Elevaciones laterales en polea (unilateral)",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides lateral",
+              "Supraespinoso"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps/lado",
+            "details": "Cal: 10-15 Serie ef. 1: 10-15 Serie ef. 2: 8-15",
+            "rest": "0:20 / 1:00",
+            "notes": "Series efectivas: máximo esfuerzo, no puedas hacer otra rep. Última serie: llega al límite y realiza todas las reps que puedas apuntando al rango indicado."
+          },
+          {
+            "id": "semana4_dia1-ex-5",
+            "name": "Curl de bíceps en polea",
+            "tags": [
+              "Bíceps"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquial anterior"
+            ],
+            "sets": "3",
+            "reps": "10–15 reps",
+            "details": "Cal: 10-15 Serie ef: máx. esfuerzo Última serie",
+            "rest": "0:30 / 2:00",
+            "notes": "Serie efectiva: Máximo esfuerzo ¡No debes poder hacer otra repetición más! Última serie: llega al límite y realiza todas las reps que puedas."
+          },
+          {
+            "id": "semana4_dia1-ex-6",
+            "name": "Extensión de tríceps con barra",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "(3 cabezas)"
+            ],
+            "sets": "3",
+            "reps": "7–15 reps",
+            "details": "Cal: 10-15 Serie ef: 7-12 Última serie: 7-12",
+            "rest": "0:30 / 2:00",
+            "notes": "Serie efectiva: Máximo esfuerzo. ¡No debes poder hacer otra rep más! Última serie: llega al límite y realiza todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 4
+      },
+      {
+        "id": "semana4_dia2",
+        "shortId": "dia2",
+        "label": "Día 2",
+        "name": "Lower Body A",
+        "title": "🦵 Lower Body A",
+        "subtitle": "Día 2 · Tren Inferior — Cuádriceps, Isquiotibiales, Pantorrillas, Glúteos",
+        "badges": [
+          "⏱ 1h 15m",
+          "🔥 Intensidad Alta",
+          "Piernas · Glúteos · Pantorrillas · Abs"
+        ],
+        "warmups": [
+          {
+            "name": "Patadas frontales",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Floor Touches",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Glute Bridge",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Sentadillas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana4_dia2-ex-0",
+            "name": "Press de pantorrillas",
+            "tags": [
+              "Pantorrillas"
+            ],
+            "muscles": [
+              "Gastrocnemio",
+              "Sóleo"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 10-15 Aprox: 10-15 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa sin agotar. Aprox: sube al peso de trabajo. Serie efectiva: Máximo esfuerzo ¡No debes poder hacer otra rep! Última serie: llega al límite."
+          },
+          {
+            "id": "semana4_dia2-ex-1",
+            "name": "Leg Press",
+            "tags": [
+              "Cuádriceps",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Glúteo mayor",
+              "Isquiotibiales"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 9-12 Aprox: 9-12 Top Set: 7-10 Back Off: 9-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pies a la anchura de hombros en la plataforma. Baja hasta que los muslos queden paralelos al piso. Empuja con los talones. Top Set: máximo peso con técnica correcta."
+          },
+          {
+            "id": "semana4_dia2-ex-2",
+            "name": "Leg Extension",
+            "tags": [
+              "Cuádriceps"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Recto femoral"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Extiende completamente la pierna en cada rep. Aprieta el cuádriceps en el punto máximo. Top Set: máximo peso con técnica correcta. Back Off (Rest Pause): realiza las reps indicadas, descansa 15–20 seg sin soltar el peso, y vuelve a hacer todas las reps que puedas con el mismo peso."
+          },
+          {
+            "id": "semana4_dia2-ex-3",
+            "name": "Leg Curl Sentado",
+            "tags": [
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Bíceps femoral",
+              "Semimembranoso"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa los isquiotibiales con peso ligero. Aprox: sube al peso de trabajo. Top Set: máximo peso posible con buena técnica. Back Off: baja el peso, apunta al rango indicado."
+          },
+          {
+            "id": "semana4_dia2-ex-4",
+            "name": "Hip Thrust en Smith",
+            "tags": [
+              "Glúteos",
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Glúteo mayor",
+              "Isquiotibiales",
+              "Erector espinal"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Espalda apoyada en el banco, barra sobre caderas. Empuja las caderas hacia arriba apretando glúteos al máximo. Top Set: máximo peso con extensión completa de cadera."
+          },
+          {
+            "id": "semana4_dia2-ex-5",
+            "name": "Aductor en máquina",
+            "tags": [
+              "Aductores",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Aductor mayor",
+              "Aductor largo",
+              "Gracilis"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Cierra las piernas contrayendo los aductores al máximo. Top Set: máximo esfuerzo, no debes poder hacer otra rep. Última serie: llega al límite total."
+          },
+          {
+            "id": "semana4_dia2-ex-6",
+            "name": "Crunch declinado",
+            "tags": [
+              "Abdominales"
+            ],
+            "muscles": [
+              "Recto abdominal",
+              "Oblicuos"
+            ],
+            "sets": "3",
+            "reps": "10–15 reps",
+            "details": "Cal: 10-15 Serie ef: máx. esfuerzo Última serie",
+            "rest": "1:30",
+            "notes": "En banco declinado. Sube controlado y baja despacio. Aprieta los abdominales en el punto de máxima contracción. Última serie: llega al límite realizando todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 4
+      },
+      {
+        "id": "semana4_dia3",
+        "shortId": "dia3",
+        "label": "Día 3",
+        "name": "Upper Body B",
+        "title": "💪 Upper Body B",
+        "subtitle": "Día 3 · Tren Superior — Pecho, Espalda, Hombros, Tríceps, Bíceps",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Hombros · Brazos · Espalda · Pecho · Tríceps · Bíceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones de codos",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana4_dia3-ex-0",
+            "name": "Press plano en máquina",
+            "tags": [
+              "Pecho",
+              "Hombros"
+            ],
+            "muscles": [
+              "Pectoral mayor",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa pecho con peso ligero. Top Set: TU SERIE MÁS PESADA — máximo peso con técnica. Back Off: baja el peso, mantén alta intensidad, llega al límite."
+          },
+          {
+            "id": "semana4_dia3-ex-1",
+            "name": "Remo en polea unilateral",
+            "tags": [
+              "Espalda",
+              "Bíceps"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Romboides",
+              "Bíceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Trabaja un lado a la vez. Jala el codo hacia atrás y aprieta la escápula. Top Set: máximo peso con buena técnica. No debes poder hacer otra rep más."
+          },
+          {
+            "id": "semana4_dia3-ex-2",
+            "name": "Kelso Shrugs con mancuernas",
+            "tags": [
+              "Trapecio"
+            ],
+            "muscles": [
+              "Trapecio medio",
+              "Romboides",
+              "Espalda alta"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Retracción de escápulas con ligera inclinación hacia adelante. Aprieta al máximo en el punto de contracción. Mantén la técnica en todas las series."
+          },
+          {
+            "id": "semana4_dia3-ex-3",
+            "name": "Elevaciones laterales con mancuernas (sentado)",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides lateral",
+              "Deltoides anterior",
+              "Supraespinoso"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Sentado para eliminar impulso. Sube hasta la altura de los hombros con codos ligeramente flexionados. Top Set: máximo esfuerzo, no puedas hacer otra rep."
+          },
+          {
+            "id": "semana4_dia3-ex-4",
+            "name": "Extensión de tríceps sobre la cabeza",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "Cabeza larga (estiramiento máximo)"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: máx. esfuerzo Última serie",
+            "rest": "0:30 / 2:00",
+            "notes": "Codos pegados a la cabeza, baja la barra detrás de la nuca. Estiramiento completo de la cabeza larga del tríceps. Máximo esfuerzo en series efectivas."
+          },
+          {
+            "id": "semana4_dia3-ex-5",
+            "name": "Curl de bíceps con barra Z",
+            "tags": [
+              "Bíceps"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquial anterior",
+              "Braquiorradial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre en barra EZ reduce tensión en muñecas. Codos fijos a los costados. Serie efectiva: Máximo esfuerzo. Última serie: llega al límite realizando todas las reps."
+          },
+          {
+            "id": "semana4_dia3-ex-6",
+            "name": "Reverse Fly en polea",
+            "tags": [
+              "Hombros post."
+            ],
+            "muscles": [
+              "Deltoides posterior",
+              "Romboides",
+              "Infraespinoso"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Ligera inclinación hacia adelante. Abre los brazos hacia atrás apretando el deltoides posterior. Controla el movimiento excéntrico. Última serie al límite."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 4
+      },
+      {
+        "id": "semana4_dia4",
+        "shortId": "dia4",
+        "label": "Día 4",
+        "name": "Descanso",
+        "title": "Día 4 — Descanso Activo",
+        "subtitle": "El descanso es parte del entrenamiento. Puedes realizar caminata ligera, movilidad o stretching. Hidratación y nutrición adecuada para recuperarte al 100% para el Día 5.",
+        "badges": [],
+        "warmups": [],
+        "exercises": [],
+        "isRest": true,
+        "weekIndex": 4
+      },
+      {
+        "id": "semana4_dia5",
+        "shortId": "dia5",
+        "label": "Día 5",
+        "name": "Lower Body B",
+        "title": "🦵 Lower Body B",
+        "subtitle": "Día 5 · Tren Inferior — Isquiotibiales, Cuádriceps, Glúteos, Espalda Baja",
+        "badges": [
+          "⏱ 1h 20m",
+          "🔥 Intensidad Alta",
+          "Piernas · Espalda Baja · Glúteos · Abs · Pantorrillas"
+        ],
+        "warmups": [
+          {
+            "name": "Patadas frontales",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Floor Touches",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Glute Bridge",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Sentadillas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana4_dia5-ex-0",
+            "name": "Leg Curl Tumbado",
+            "tags": [
+              "Isquiotibiales"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Bíceps femoral",
+              "Gastrocnemio (cab. corta)"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa isquiotibiales con peso ligero. Top Set: TU SERIE MÁS PESADA — máximo peso con buena técnica. Back Off: baja el peso pero mantén la alta intensidad."
+          },
+          {
+            "id": "semana4_dia5-ex-1",
+            "name": "Hack Squat",
+            "tags": [
+              "Cuádriceps",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Cuádriceps (4 cabezas)",
+              "Glúteo mayor",
+              "Isquiotibiales"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pies a la anchura de hombros. Baja hasta paralelo o más. Empuja con talones. Top Set: máximo peso con técnica correcta. No debes poder hacer otra rep más."
+          },
+          {
+            "id": "semana4_dia5-ex-2",
+            "name": "Peso muerto rumano con mancuernas",
+            "tags": [
+              "Isquiotibiales",
+              "Glúteos"
+            ],
+            "muscles": [
+              "Isquiotibiales",
+              "Glúteo mayor",
+              "Erector espinal"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Bisagra de cadera, espalda recta, piernas semirrectas. Baja las mancuernas siguiendo los muslos. Siente el estiramiento en isquiotibiales. Top Set: máximo esfuerzo."
+          },
+          {
+            "id": "semana4_dia5-ex-3",
+            "name": "Leg Extension (unilateral)",
+            "tags": [
+              "Cuádriceps"
+            ],
+            "muscles": [
+              "Cuádriceps (aislamiento)",
+              "Recto femoral",
+              "Vasto lateral / medial"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Coloca un peso exigente. Realiza repeticiones hasta que no puedas hacer una más. ¡Esfuérzate al máximo! Última serie: llega al límite y realiza todas las reps."
+          },
+          {
+            "id": "semana4_dia5-ex-4",
+            "name": "Patada a 30 grados",
+            "tags": [
+              "Glúteos"
+            ],
+            "muscles": [
+              "Glúteo mayor",
+              "Glúteo medio",
+              "Isquiotibiales (asistencia)"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Pierna en ángulo de 30° hacia afuera para máxima activación glútea. Coloca un peso exigente. Realiza reps hasta el máximo. Última serie: llega al límite total."
+          },
+          {
+            "id": "semana4_dia5-ex-5",
+            "name": "Costurera (máquina abductora)",
+            "tags": [
+              "Glúteos",
+              "Abductores"
+            ],
+            "muscles": [
+              "Glúteo medio",
+              "Glúteo menor",
+              "Tensor fascia lata"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps / lado",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Cal: activa los abductores y glúteo medio. Aprox: sube al peso de trabajo. Top Set: máximo peso con buena técnica. Back Off: mantén la intensidad, llega al límite absoluto con todas las reps que puedas."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 4
+      },
+      {
+        "id": "semana4_dia6",
+        "shortId": "dia6",
+        "label": "Día 6",
+        "name": "Upper Body C",
+        "title": "🏋️ Upper Body C",
+        "subtitle": "Día 6 · Tren Superior — Espalda, Pecho, Hombros, Tríceps, Bíceps",
+        "badges": [
+          "⏱ 1h 15m",
+          "🔥 Intensidad Alta",
+          "Hombros · Brazos · Espalda · Pecho · Tríceps · Bíceps"
+        ],
+        "warmups": [
+          {
+            "name": "Rotaciones de hombros",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones de codos",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Rotaciones internas y externas",
+            "reps": "15 reps / lado"
+          },
+          {
+            "name": "Planchas",
+            "reps": "15 reps"
+          },
+          {
+            "name": "Polichinelas",
+            "reps": "15 reps"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "semana4_dia6-ex-0",
+            "name": "Pullover en polea",
+            "tags": [
+              "Espalda",
+              "Pecho"
+            ],
+            "muscles": [
+              "Dorsal ancho",
+              "Pectoral mayor (fibras bajas)",
+              "Serrato anterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Excelente para el estiramiento del dorsal. Mantén brazos ligeramente flexionados. Top Set: TU SERIE MÁS PESADA. Back Off: baja el peso, llega al límite en todas las reps."
+          },
+          {
+            "id": "semana4_dia6-ex-1",
+            "name": "Remo en máquina hammer (espalda alta)",
+            "tags": [
+              "Espalda alta"
+            ],
+            "muscles": [
+              "Trapecio medio",
+              "Romboides",
+              "Deltoides posterior"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre neutro (hammer). Jala los codos hacia atrás y arriba apretando la espalda alta. Aprieta escápulas al final del movimiento. Top Set: máximo esfuerzo."
+          },
+          {
+            "id": "semana4_dia6-ex-2",
+            "name": "Press inclinado en Smith",
+            "tags": [
+              "Pecho clavicular"
+            ],
+            "muscles": [
+              "Pectoral clavicular",
+              "Deltoides anterior",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Banco a 30-45°. La barra Smith guía el movimiento. Top Set: TU SERIE MÁS PESADA. Back Off: baja el peso, mantén alta intensidad, llega al límite de reps."
+          },
+          {
+            "id": "semana4_dia6-ex-3",
+            "name": "Press de hombros en Smith",
+            "tags": [
+              "Hombros"
+            ],
+            "muscles": [
+              "Deltoides (3 cabezas)",
+              "Trapecio",
+              "Tríceps"
+            ],
+            "sets": "4",
+            "reps": "7–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 7-10 Back Off: 10-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Empuja la barra verticalmente. Activa los tres haces del deltoides. Top Set: máximo peso con técnica correcta, no debes poder hacer otra rep. Back Off al límite."
+          },
+          {
+            "id": "semana4_dia6-ex-4",
+            "name": "Extensión de tríceps con soga",
+            "tags": [
+              "Tríceps"
+            ],
+            "muscles": [
+              "Tríceps braquial",
+              "Cabeza lateral y medial"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Separa la soga al final del movimiento para mayor activación. Codos fijos pegados al cuerpo. Cal: activa sin agotar. Top Set: máximo peso con buena técnica. Back Off: mantén intensidad al límite."
+          },
+          {
+            "id": "semana4_dia6-ex-5",
+            "name": "Curl Martillo con mancuernas",
+            "tags": [
+              "Bíceps",
+              "Braquiorradial"
+            ],
+            "muscles": [
+              "Bíceps braquial",
+              "Braquiorradial",
+              "Braquial anterior"
+            ],
+            "sets": "3",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Serie ef: 8-15 Última serie: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Agarre neutro (pulgares arriba). Activa mejor el braquiorradial. Serie efectiva: peso exigente, máximo esfuerzo. Última serie: llega al límite y realiza todas las reps."
+          },
+          {
+            "id": "semana4_dia6-ex-6",
+            "name": "Elevaciones en Y en polea",
+            "tags": [
+              "Hombros post.",
+              "Trapecio"
+            ],
+            "muscles": [
+              "Deltoides posterior",
+              "Trapecio medio e inferior",
+              "Romboides"
+            ],
+            "sets": "4",
+            "reps": "8–15 reps",
+            "details": "Cal: 8-12 Aprox: 8-12 Top Set: 8-15 Back Off: 8-15",
+            "rest": "0:30 / 2:00",
+            "notes": "Forma una \"Y\" con los brazos al elevarlos. Activa deltoides posterior y trapecio inferior. Cal: activa con peso ligero. Top Set: máximo esfuerzo, no debes poder hacer otra rep. Back Off: llega al límite total."
+          }
+        ],
+        "isRest": false,
+        "weekIndex": 4
+      }
+    ]
+  }
+]
